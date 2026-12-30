@@ -1,9 +1,9 @@
-/* 2027 ONE STORY 통독표 — Service Worker
+/* F.M 통독학교 — Service Worker
  * 오프라인 우선 + 백그라운드 갱신 (stale-while-revalidate)
  * - 모든 경로는 sw.js 기준 상대 경로라 GitHub Pages 하위 경로(/<repo>/)에서도 동작합니다.
  * - index.html 등을 고친 뒤에는 아래 CACHE_NAME의 버전을 올려 주세요. (예: v1 -> v2)
  */
-const CACHE_NAME = 'one-story-2027-v1';
+const CACHE_NAME = 'one-story-2027-v2';
 const CACHE_PREFIX = 'one-story-2027-';
 const PRECACHE = [
   './',
@@ -64,7 +64,7 @@ self.addEventListener('fetch', (event) => {
           if (isNavigate) {
             return cache.match('./index.html').then((fallback) =>
               fallback || new Response(
-                '<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>통독표</title><p style="font-family:sans-serif;padding:24px">지금은 오프라인이고 저장된 화면이 없어요. 연결된 뒤 다시 열어 주세요.</p></html>',
+                '<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>F.M 통독학교</title><p style="font-family:sans-serif;padding:24px">지금은 오프라인이고 저장된 화면이 없어요. 연결된 뒤 다시 열어 주세요.</p></html>',
                 { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }
               )
             );

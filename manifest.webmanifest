@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "2027 ONE STORY 통독표",
-  "short_name": "통독표",
-  "description": "2027 ONE STORY 통독학교 · 24주 144일 성경 통독 체크표. 체크 기록은 이 기기에만 저장됩니다.",
+  "name": "F.M(FaithMaze) 통독학교",
+  "short_name": "F.M 통독학교",
+  "description": "F.M(FaithMaze) 통독학교 · 24주 144일 성경 통독 체크표. 체크 기록은 이 기기에만 저장됩니다.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
